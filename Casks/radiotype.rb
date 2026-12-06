@@ -1,6 +1,6 @@
 cask "radiotype" do
-  version "1.2.1"
-  sha256 "a091326bf113a17ca33e0f8602b678bc195d3ea5f1ea135c9758274a8f48fe6b"
+  version "1.3.0"
+  sha256 "3c1589c3d5355b4a20da001c1e281a83916394fa11bd3b328336693a498b744e"
 
   url "https://github.com/pentecton/radiotype/releases/download/v#{version}/RadioType-macos-arm64.zip"
   name "RadioType"
